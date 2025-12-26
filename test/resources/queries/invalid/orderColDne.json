@@ -1,0 +1,19 @@
+{
+	"title": "order col dne",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_avg": 97
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"sections_avg"
+			],
+			"ORDER": "fake column"
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

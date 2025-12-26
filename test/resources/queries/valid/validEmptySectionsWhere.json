@@ -1,0 +1,1377 @@
+{
+	"title": "valid empty sections where",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"minAvg",
+				"maxAvg",
+				"sumAvg",
+				"avgSection"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"minAvg",
+					"maxAvg",
+					"sumAvg",
+					"avgSection"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"minAvg": {
+						"MIN": "sections_avg"
+					}
+				},
+				{
+					"maxAvg": {
+						"MAX": "sections_avg"
+					}
+				},
+				{
+					"sumAvg": {
+						"SUM": "sections_avg"
+					}
+				},
+				{
+					"avgSection": {
+						"AVG": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "aanb",
+			"minAvg": 87.83,
+			"maxAvg": 94.44,
+			"sumAvg": 364.54,
+			"avgSection": 91.14
+		},
+		{
+			"sections_dept": "biof",
+			"minAvg": 87.33,
+			"maxAvg": 93.45,
+			"sumAvg": 2064.63,
+			"avgSection": 89.77
+		},
+		{
+			"sections_dept": "lais",
+			"minAvg": 86.33,
+			"maxAvg": 86.71,
+			"sumAvg": 346.08,
+			"avgSection": 86.52
+		},
+		{
+			"sections_dept": "sts",
+			"minAvg": 85.57,
+			"maxAvg": 90,
+			"sumAvg": 1046.94,
+			"avgSection": 87.25
+		},
+		{
+			"sections_dept": "info",
+			"minAvg": 85.4,
+			"maxAvg": 85.4,
+			"sumAvg": 170.8,
+			"avgSection": 85.4
+		},
+		{
+			"sections_dept": "gsat",
+			"minAvg": 84.9,
+			"maxAvg": 90.29,
+			"sumAvg": 2459.02,
+			"avgSection": 87.82
+		},
+		{
+			"sections_dept": "gbpr",
+			"minAvg": 84.8,
+			"maxAvg": 85,
+			"sumAvg": 339.6,
+			"avgSection": 84.9
+		},
+		{
+			"sections_dept": "cnto",
+			"minAvg": 84.59,
+			"maxAvg": 89.42,
+			"sumAvg": 432.66,
+			"avgSection": 86.53
+		},
+		{
+			"sections_dept": "cell",
+			"minAvg": 84.29,
+			"maxAvg": 94.4,
+			"sumAvg": 12836.6,
+			"avgSection": 89.14
+		},
+		{
+			"sections_dept": "iwme",
+			"minAvg": 84,
+			"maxAvg": 84,
+			"sumAvg": 168,
+			"avgSection": 84
+		},
+		{
+			"sections_dept": "zool",
+			"minAvg": 83.67,
+			"maxAvg": 92.71,
+			"sumAvg": 3203.23,
+			"avgSection": 88.98
+		},
+		{
+			"sections_dept": "onco",
+			"minAvg": 83.45,
+			"maxAvg": 93.07,
+			"sumAvg": 1616.8,
+			"avgSection": 89.82
+		},
+		{
+			"sections_dept": "bota",
+			"minAvg": 83.43,
+			"maxAvg": 92,
+			"sumAvg": 2622.1,
+			"avgSection": 87.4
+		},
+		{
+			"sections_dept": "chil",
+			"minAvg": 83,
+			"maxAvg": 92,
+			"sumAvg": 2400.88,
+			"avgSection": 88.92
+		},
+		{
+			"sections_dept": "hunu",
+			"minAvg": 81.6,
+			"maxAvg": 91.33,
+			"sumAvg": 2248.1,
+			"avgSection": 86.47
+		},
+		{
+			"sections_dept": "phth",
+			"minAvg": 81.32,
+			"maxAvg": 95.37,
+			"sumAvg": 10564.04,
+			"avgSection": 86.59
+		},
+		{
+			"sections_dept": "anat",
+			"minAvg": 80.28,
+			"maxAvg": 92,
+			"sumAvg": 2546.94,
+			"avgSection": 84.9
+		},
+		{
+			"sections_dept": "gpp",
+			"minAvg": 80.16,
+			"maxAvg": 93.04,
+			"sumAvg": 2037.3,
+			"avgSection": 84.89
+		},
+		{
+			"sections_dept": "iar",
+			"minAvg": 80,
+			"maxAvg": 87.5,
+			"sumAvg": 423.03,
+			"avgSection": 84.61
+		},
+		{
+			"sections_dept": "bait",
+			"minAvg": 79.75,
+			"maxAvg": 86.83,
+			"sumAvg": 7473.94,
+			"avgSection": 83.04
+		},
+		{
+			"sections_dept": "ufor",
+			"minAvg": 79.7,
+			"maxAvg": 84.08,
+			"sumAvg": 489.04,
+			"avgSection": 81.51
+		},
+		{
+			"sections_dept": "midw",
+			"minAvg": 79.22,
+			"maxAvg": 96.5,
+			"sumAvg": 14255.28,
+			"avgSection": 86.92
+		},
+		{
+			"sections_dept": "bapa",
+			"minAvg": 79,
+			"maxAvg": 85.4,
+			"sumAvg": 3988.82,
+			"avgSection": 81.4
+		},
+		{
+			"sections_dept": "baen",
+			"minAvg": 78.97,
+			"maxAvg": 87.13,
+			"sumAvg": 7181.1,
+			"avgSection": 82.54
+		},
+		{
+			"sections_dept": "libe",
+			"minAvg": 78.72,
+			"maxAvg": 92.26,
+			"sumAvg": 9187.27,
+			"avgSection": 85.07
+		},
+		{
+			"sections_dept": "medi",
+			"minAvg": 78.6,
+			"maxAvg": 93.5,
+			"sumAvg": 11011.94,
+			"avgSection": 87.4
+		},
+		{
+			"sections_dept": "etec",
+			"minAvg": 78.55,
+			"maxAvg": 96.47,
+			"sumAvg": 36775.88,
+			"avgSection": 89.05
+		},
+		{
+			"sections_dept": "plan",
+			"minAvg": 78.51,
+			"maxAvg": 96.47,
+			"sumAvg": 13061.09,
+			"avgSection": 87.66
+		},
+		{
+			"sections_dept": "edst",
+			"minAvg": 78.18,
+			"maxAvg": 96.46,
+			"sumAvg": 32590.74,
+			"avgSection": 87.61
+		},
+		{
+			"sections_dept": "mrne",
+			"minAvg": 78.17,
+			"maxAvg": 89.4,
+			"sumAvg": 3376.22,
+			"avgSection": 84.41
+		},
+		{
+			"sections_dept": "hgse",
+			"minAvg": 78,
+			"maxAvg": 95.29,
+			"sumAvg": 6035.72,
+			"avgSection": 86.22
+		},
+		{
+			"sections_dept": "fish",
+			"minAvg": 78,
+			"maxAvg": 94,
+			"sumAvg": 3856.38,
+			"avgSection": 87.64
+		},
+		{
+			"sections_dept": "appp",
+			"minAvg": 77.99,
+			"maxAvg": 85.16,
+			"sumAvg": 645.58,
+			"avgSection": 80.7
+		},
+		{
+			"sections_dept": "rsot",
+			"minAvg": 77.98,
+			"maxAvg": 91.7,
+			"sumAvg": 14069.53,
+			"avgSection": 85.27
+		},
+		{
+			"sections_dept": "ursy",
+			"minAvg": 77.89,
+			"maxAvg": 82.83,
+			"sumAvg": 321.44,
+			"avgSection": 80.36
+		},
+		{
+			"sections_dept": "swed",
+			"minAvg": 77.88,
+			"maxAvg": 84.92,
+			"sumAvg": 2202.28,
+			"avgSection": 81.57
+		},
+		{
+			"sections_dept": "basm",
+			"minAvg": 77.68,
+			"maxAvg": 87.56,
+			"sumAvg": 13620.74,
+			"avgSection": 82.55
+		},
+		{
+			"sections_dept": "name",
+			"minAvg": 77.62,
+			"maxAvg": 91.57,
+			"sumAvg": 3554.32,
+			"avgSection": 84.63
+		},
+		{
+			"sections_dept": "bama",
+			"minAvg": 77.57,
+			"maxAvg": 87.7,
+			"sumAvg": 15400.05,
+			"avgSection": 81.92
+		},
+		{
+			"sections_dept": "ccst",
+			"minAvg": 77.5,
+			"maxAvg": 93.67,
+			"sumAvg": 4202.48,
+			"avgSection": 85.76
+		},
+		{
+			"sections_dept": "pols",
+			"minAvg": 77.36,
+			"maxAvg": 88.3,
+			"sumAvg": 1788.58,
+			"avgSection": 81.3
+		},
+		{
+			"sections_dept": "bams",
+			"minAvg": 77.2,
+			"maxAvg": 91.47,
+			"sumAvg": 16556.46,
+			"avgSection": 82.78
+		},
+		{
+			"sections_dept": "baul",
+			"minAvg": 76.77,
+			"maxAvg": 85.62,
+			"sumAvg": 1488,
+			"avgSection": 82.67
+		},
+		{
+			"sections_dept": "scan",
+			"minAvg": 76.63,
+			"maxAvg": 86.35,
+			"sumAvg": 3082.32,
+			"avgSection": 81.11
+		},
+		{
+			"sections_dept": "udes",
+			"minAvg": 76.43,
+			"maxAvg": 89.5,
+			"sumAvg": 1359.68,
+			"avgSection": 84.98
+		},
+		{
+			"sections_dept": "cics",
+			"minAvg": 76.39,
+			"maxAvg": 89.68,
+			"sumAvg": 2311.68,
+			"avgSection": 82.56
+		},
+		{
+			"sections_dept": "edcp",
+			"minAvg": 76.18,
+			"maxAvg": 95.58,
+			"sumAvg": 23863.7,
+			"avgSection": 88.38
+		},
+		{
+			"sections_dept": "hinu",
+			"minAvg": 76.09,
+			"maxAvg": 93.22,
+			"sumAvg": 1348.41,
+			"avgSection": 84.28
+		},
+		{
+			"sections_dept": "isci",
+			"minAvg": 75.79,
+			"maxAvg": 90.44,
+			"sumAvg": 5796.45,
+			"avgSection": 81.64
+		},
+		{
+			"sections_dept": "bmeg",
+			"minAvg": 75.76,
+			"maxAvg": 95.15,
+			"sumAvg": 8398.3,
+			"avgSection": 84.83
+		},
+		{
+			"sections_dept": "babs",
+			"minAvg": 75.63,
+			"maxAvg": 91.38,
+			"sumAvg": 4287.84,
+			"avgSection": 82.46
+		},
+		{
+			"sections_dept": "fhis",
+			"minAvg": 75.63,
+			"maxAvg": 79.89,
+			"sumAvg": 311.04,
+			"avgSection": 77.76
+		},
+		{
+			"sections_dept": "bafi",
+			"minAvg": 75.54,
+			"maxAvg": 89.43,
+			"sumAvg": 26409.28,
+			"avgSection": 82.79
+		},
+		{
+			"sections_dept": "arbc",
+			"minAvg": 75.4,
+			"maxAvg": 83.13,
+			"sumAvg": 1281.2,
+			"avgSection": 80.08
+		},
+		{
+			"sections_dept": "eced",
+			"minAvg": 75.25,
+			"maxAvg": 93.72,
+			"sumAvg": 12476.23,
+			"avgSection": 84.87
+		},
+		{
+			"sections_dept": "ceen",
+			"minAvg": 74.96,
+			"maxAvg": 94.27,
+			"sumAvg": 4549.59,
+			"avgSection": 84.25
+		},
+		{
+			"sections_dept": "ba",
+			"minAvg": 74.58,
+			"maxAvg": 87.24,
+			"sumAvg": 12220.61,
+			"avgSection": 82.02
+		},
+		{
+			"sections_dept": "spha",
+			"minAvg": 74.57,
+			"maxAvg": 89.76,
+			"sumAvg": 26233.51,
+			"avgSection": 82.5
+		},
+		{
+			"sections_dept": "jrnl",
+			"minAvg": 74.5,
+			"maxAvg": 89.93,
+			"sumAvg": 2972.58,
+			"avgSection": 84.93
+		},
+		{
+			"sections_dept": "basc",
+			"minAvg": 74.42,
+			"maxAvg": 86.04,
+			"sumAvg": 7231.03,
+			"avgSection": 81.25
+		},
+		{
+			"sections_dept": "baac",
+			"minAvg": 74.39,
+			"maxAvg": 86.81,
+			"sumAvg": 12439.94,
+			"avgSection": 80.26
+		},
+		{
+			"sections_dept": "rmes",
+			"minAvg": 74.33,
+			"maxAvg": 89.25,
+			"sumAvg": 12327.82,
+			"avgSection": 83.86
+		},
+		{
+			"sections_dept": "bahr",
+			"minAvg": 74.21,
+			"maxAvg": 86.7,
+			"sumAvg": 14235.27,
+			"avgSection": 81.34
+		},
+		{
+			"sections_dept": "libr",
+			"minAvg": 74.07,
+			"maxAvg": 96.1,
+			"sumAvg": 40333.57,
+			"avgSection": 84.73
+		},
+		{
+			"sections_dept": "arst",
+			"minAvg": 73.56,
+			"maxAvg": 96.94,
+			"sumAvg": 21204.8,
+			"avgSection": 84.48
+		},
+		{
+			"sections_dept": "larc",
+			"minAvg": 73.56,
+			"maxAvg": 92.8,
+			"sumAvg": 25990.1,
+			"avgSection": 82.51
+		},
+		{
+			"sections_dept": "path",
+			"minAvg": 73.47,
+			"maxAvg": 93.5,
+			"sumAvg": 38697.23,
+			"avgSection": 83.22
+		},
+		{
+			"sections_dept": "dani",
+			"minAvg": 73.43,
+			"maxAvg": 89.27,
+			"sumAvg": 2172.8,
+			"avgSection": 83.57
+		},
+		{
+			"sections_dept": "soil",
+			"minAvg": 73.38,
+			"maxAvg": 91.43,
+			"sumAvg": 5272.14,
+			"avgSection": 82.38
+		},
+		{
+			"sections_dept": "coec",
+			"minAvg": 73.34,
+			"maxAvg": 82.77,
+			"sumAvg": 1318.13,
+			"avgSection": 77.54
+		},
+		{
+			"sections_dept": "arch",
+			"minAvg": 73,
+			"maxAvg": 90,
+			"sumAvg": 55646.25,
+			"avgSection": 81.24
+		},
+		{
+			"sections_dept": "fnel",
+			"minAvg": 73,
+			"maxAvg": 87.5,
+			"sumAvg": 1620.72,
+			"avgSection": 81.04
+		},
+		{
+			"sections_dept": "sowk",
+			"minAvg": 72.95,
+			"maxAvg": 96.15,
+			"sumAvg": 45012.12,
+			"avgSection": 84.77
+		},
+		{
+			"sections_dept": "eece",
+			"minAvg": 72.76,
+			"maxAvg": 98.75,
+			"sumAvg": 42782.11,
+			"avgSection": 85.39
+		},
+		{
+			"sections_dept": "dent",
+			"minAvg": 72.75,
+			"maxAvg": 94.33,
+			"sumAvg": 31784.97,
+			"avgSection": 84.31
+		},
+		{
+			"sections_dept": "envr",
+			"minAvg": 72.6,
+			"maxAvg": 89.17,
+			"sumAvg": 6781.2,
+			"avgSection": 81.7
+		},
+		{
+			"sections_dept": "crwr",
+			"minAvg": 72.31,
+			"maxAvg": 98,
+			"sumAvg": 17282.78,
+			"avgSection": 83.09
+		},
+		{
+			"sections_dept": "fnis",
+			"minAvg": 72.18,
+			"maxAvg": 84.78,
+			"sumAvg": 1398.98,
+			"avgSection": 77.72
+		},
+		{
+			"sections_dept": "cohr",
+			"minAvg": 72.14,
+			"maxAvg": 90.46,
+			"sumAvg": 13916.62,
+			"avgSection": 79.07
+		},
+		{
+			"sections_dept": "food",
+			"minAvg": 72.07,
+			"maxAvg": 90.68,
+			"sumAvg": 13393.06,
+			"avgSection": 81.66
+		},
+		{
+			"sections_dept": "bala",
+			"minAvg": 71.92,
+			"maxAvg": 83.2,
+			"sumAvg": 1309.8,
+			"avgSection": 77.05
+		},
+		{
+			"sections_dept": "cnrs",
+			"minAvg": 71.3,
+			"maxAvg": 89.13,
+			"sumAvg": 2439.18,
+			"avgSection": 78.68
+		},
+		{
+			"sections_dept": "asic",
+			"minAvg": 71.27,
+			"maxAvg": 80.79,
+			"sumAvg": 1307.86,
+			"avgSection": 76.93
+		},
+		{
+			"sections_dept": "ends",
+			"minAvg": 71.17,
+			"maxAvg": 87.17,
+			"sumAvg": 11769.6,
+			"avgSection": 80.61
+		},
+		{
+			"sections_dept": "sans",
+			"minAvg": 70.69,
+			"maxAvg": 92.5,
+			"sumAvg": 1698.38,
+			"avgSection": 84.92
+		},
+		{
+			"sections_dept": "cnps",
+			"minAvg": 70.66,
+			"maxAvg": 99.19,
+			"sumAvg": 62666.26,
+			"avgSection": 87.04
+		},
+		{
+			"sections_dept": "grek",
+			"minAvg": 70.4,
+			"maxAvg": 84.43,
+			"sumAvg": 2211.12,
+			"avgSection": 78.97
+		},
+		{
+			"sections_dept": "fipr",
+			"minAvg": 70.3,
+			"maxAvg": 96.4,
+			"sumAvg": 14374.3,
+			"avgSection": 82.14
+		},
+		{
+			"sections_dept": "phrm",
+			"minAvg": 70.11,
+			"maxAvg": 94.23,
+			"sumAvg": 926.54,
+			"avgSection": 84.23
+		},
+		{
+			"sections_dept": "nurs",
+			"minAvg": 70,
+			"maxAvg": 98.71,
+			"sumAvg": 76918.76,
+			"avgSection": 84.53
+		},
+		{
+			"sections_dept": "clch",
+			"minAvg": 69.76,
+			"maxAvg": 79.5,
+			"sumAvg": 1061.76,
+			"avgSection": 75.84
+		},
+		{
+			"sections_dept": "cpen",
+			"minAvg": 69.41,
+			"maxAvg": 86.9,
+			"sumAvg": 3429.4,
+			"avgSection": 77.94
+		},
+		{
+			"sections_dept": "urst",
+			"minAvg": 69.34,
+			"maxAvg": 82.16,
+			"sumAvg": 2498.66,
+			"avgSection": 78.08
+		},
+		{
+			"sections_dept": "mdvl",
+			"minAvg": 69.28,
+			"maxAvg": 77.39,
+			"sumAvg": 1497.84,
+			"avgSection": 74.89
+		},
+		{
+			"sections_dept": "atsc",
+			"minAvg": 69.25,
+			"maxAvg": 92,
+			"sumAvg": 6257.4,
+			"avgSection": 81.26
+		},
+		{
+			"sections_dept": "laso",
+			"minAvg": 68.53,
+			"maxAvg": 78.72,
+			"sumAvg": 1029.34,
+			"avgSection": 73.52
+		},
+		{
+			"sections_dept": "rhsc",
+			"minAvg": 68.5,
+			"maxAvg": 95,
+			"sumAvg": 18057.35,
+			"avgSection": 85.99
+		},
+		{
+			"sections_dept": "itst",
+			"minAvg": 68.4,
+			"maxAvg": 93,
+			"sumAvg": 7473.06,
+			"avgSection": 76.26
+		},
+		{
+			"sections_dept": "cens",
+			"minAvg": 68.23,
+			"maxAvg": 87.87,
+			"sumAvg": 6915.32,
+			"avgSection": 79.49
+		},
+		{
+			"sections_dept": "igen",
+			"minAvg": 68.06,
+			"maxAvg": 89.06,
+			"sumAvg": 4472.06,
+			"avgSection": 79.86
+		},
+		{
+			"sections_dept": "nrsc",
+			"minAvg": 68,
+			"maxAvg": 90.67,
+			"sumAvg": 6399.2,
+			"avgSection": 84.2
+		},
+		{
+			"sections_dept": "pers",
+			"minAvg": 67.78,
+			"maxAvg": 89.25,
+			"sumAvg": 4018.64,
+			"avgSection": 82.01
+		},
+		{
+			"sections_dept": "port",
+			"minAvg": 67.73,
+			"maxAvg": 90,
+			"sumAvg": 3999.58,
+			"avgSection": 79.99
+		},
+		{
+			"sections_dept": "cons",
+			"minAvg": 67.64,
+			"maxAvg": 90.39,
+			"sumAvg": 16921.35,
+			"avgSection": 77.98
+		},
+		{
+			"sections_dept": "adhe",
+			"minAvg": 67.5,
+			"maxAvg": 96.11,
+			"sumAvg": 19241.49,
+			"avgSection": 82.94
+		},
+		{
+			"sections_dept": "rgla",
+			"minAvg": 67.43,
+			"maxAvg": 80.58,
+			"sumAvg": 1242.28,
+			"avgSection": 77.64
+		},
+		{
+			"sections_dept": "fist",
+			"minAvg": 67.11,
+			"maxAvg": 85.38,
+			"sumAvg": 15641.22,
+			"avgSection": 75.93
+		},
+		{
+			"sections_dept": "spph",
+			"minAvg": 66.8,
+			"maxAvg": 98.98,
+			"sumAvg": 53370.14,
+			"avgSection": 86.36
+		},
+		{
+			"sections_dept": "arth",
+			"minAvg": 66.38,
+			"maxAvg": 93,
+			"sumAvg": 32937.45,
+			"avgSection": 77.87
+		},
+		{
+			"sections_dept": "cogs",
+			"minAvg": 66.37,
+			"maxAvg": 89.33,
+			"sumAvg": 10557.71,
+			"avgSection": 77.06
+		},
+		{
+			"sections_dept": "last",
+			"minAvg": 65.9,
+			"maxAvg": 84.58,
+			"sumAvg": 2415.2,
+			"avgSection": 75.47
+		},
+		{
+			"sections_dept": "scie",
+			"minAvg": 65.81,
+			"maxAvg": 86.81,
+			"sumAvg": 10526.78,
+			"avgSection": 75.19
+		},
+		{
+			"sections_dept": "korn",
+			"minAvg": 65.75,
+			"maxAvg": 84,
+			"sumAvg": 6412.4,
+			"avgSection": 76.34
+		},
+		{
+			"sections_dept": "nest",
+			"minAvg": 65.67,
+			"maxAvg": 87.5,
+			"sumAvg": 6082.83,
+			"avgSection": 74.18
+		},
+		{
+			"sections_dept": "law",
+			"minAvg": 65.64,
+			"maxAvg": 86.6,
+			"sumAvg": 84747.65,
+			"avgSection": 76.21
+		},
+		{
+			"sections_dept": "hebr",
+			"minAvg": 65.58,
+			"maxAvg": 83.57,
+			"sumAvg": 1399.38,
+			"avgSection": 77.74
+		},
+		{
+			"sections_dept": "epse",
+			"minAvg": 65.55,
+			"maxAvg": 98.8,
+			"sumAvg": 99019.87,
+			"avgSection": 89.94
+		},
+		{
+			"sections_dept": "caps",
+			"minAvg": 65.5,
+			"maxAvg": 89.8,
+			"sumAvg": 6979.4,
+			"avgSection": 81.16
+		},
+		{
+			"sections_dept": "visa",
+			"minAvg": 65.5,
+			"maxAvg": 89,
+			"sumAvg": 46152.03,
+			"avgSection": 76.92
+		},
+		{
+			"sections_dept": "fnh",
+			"minAvg": 65.44,
+			"maxAvg": 93.05,
+			"sumAvg": 60040.05,
+			"avgSection": 78.28
+		},
+		{
+			"sections_dept": "relg",
+			"minAvg": 65.38,
+			"maxAvg": 84.6,
+			"sumAvg": 8283.52,
+			"avgSection": 76.7
+		},
+		{
+			"sections_dept": "mine",
+			"minAvg": 65.12,
+			"maxAvg": 96.59,
+			"sumAvg": 42116.06,
+			"avgSection": 79.77
+		},
+		{
+			"sections_dept": "soci",
+			"minAvg": 65.07,
+			"maxAvg": 88.71,
+			"sumAvg": 24619.49,
+			"avgSection": 76.46
+		},
+		{
+			"sections_dept": "chin",
+			"minAvg": 65,
+			"maxAvg": 86.13,
+			"sumAvg": 74466.93,
+			"avgSection": 76.45
+		},
+		{
+			"sections_dept": "punj",
+			"minAvg": 64.89,
+			"maxAvg": 89.08,
+			"sumAvg": 5507.92,
+			"avgSection": 81
+		},
+		{
+			"sections_dept": "bioc",
+			"minAvg": 64.67,
+			"maxAvg": 90.57,
+			"sumAvg": 23057.48,
+			"avgSection": 77.9
+		},
+		{
+			"sections_dept": "grsj",
+			"minAvg": 64.67,
+			"maxAvg": 90,
+			"sumAvg": 12836.93,
+			"avgSection": 79.73
+		},
+		{
+			"sections_dept": "arcl",
+			"minAvg": 64.5,
+			"maxAvg": 80.82,
+			"sumAvg": 3445.92,
+			"avgSection": 73.32
+		},
+		{
+			"sections_dept": "russ",
+			"minAvg": 64.13,
+			"maxAvg": 92.3,
+			"sumAvg": 9944.46,
+			"avgSection": 81.51
+		},
+		{
+			"sections_dept": "cpsc",
+			"minAvg": 64,
+			"maxAvg": 95,
+			"sumAvg": 86189.91,
+			"avgSection": 77.58
+		},
+		{
+			"sections_dept": "thtr",
+			"minAvg": 63.78,
+			"maxAvg": 95.2,
+			"sumAvg": 44548.53,
+			"avgSection": 82.8
+		},
+		{
+			"sections_dept": "micb",
+			"minAvg": 63.59,
+			"maxAvg": 94.17,
+			"sumAvg": 38015.14,
+			"avgSection": 79.53
+		},
+		{
+			"sections_dept": "astu",
+			"minAvg": 63.14,
+			"maxAvg": 83.14,
+			"sumAvg": 3758.02,
+			"avgSection": 72.27
+		},
+		{
+			"sections_dept": "geob",
+			"minAvg": 62.81,
+			"maxAvg": 88.17,
+			"sumAvg": 24861.83,
+			"avgSection": 73.56
+		},
+		{
+			"sections_dept": "clst",
+			"minAvg": 62.74,
+			"maxAvg": 88.4,
+			"sumAvg": 25488.97,
+			"avgSection": 74.31
+		},
+		{
+			"sections_dept": "audi",
+			"minAvg": 62.63,
+			"maxAvg": 96.9,
+			"sumAvg": 48786.25,
+			"avgSection": 86.35
+		},
+		{
+			"sections_dept": "obst",
+			"minAvg": 62.5,
+			"maxAvg": 95,
+			"sumAvg": 5377.01,
+			"avgSection": 85.35
+		},
+		{
+			"sections_dept": "astr",
+			"minAvg": 62.5,
+			"maxAvg": 91.4,
+			"sumAvg": 14432.23,
+			"avgSection": 76.36
+		},
+		{
+			"sections_dept": "pcth",
+			"minAvg": 62.33,
+			"maxAvg": 96,
+			"sumAvg": 16055.9,
+			"avgSection": 84.95
+		},
+		{
+			"sections_dept": "geog",
+			"minAvg": 62.22,
+			"maxAvg": 90,
+			"sumAvg": 68500.31,
+			"avgSection": 74.54
+		},
+		{
+			"sections_dept": "fmst",
+			"minAvg": 61.97,
+			"maxAvg": 86,
+			"sumAvg": 20952.62,
+			"avgSection": 72.75
+		},
+		{
+			"sections_dept": "kin",
+			"minAvg": 61.45,
+			"maxAvg": 96.06,
+			"sumAvg": 54737.68,
+			"avgSection": 79.33
+		},
+		{
+			"sections_dept": "fren",
+			"minAvg": 61.36,
+			"maxAvg": 88.5,
+			"sumAvg": 75280.02,
+			"avgSection": 73.66
+		},
+		{
+			"sections_dept": "rmst",
+			"minAvg": 61.21,
+			"maxAvg": 79,
+			"sumAvg": 1398.52,
+			"avgSection": 69.93
+		},
+		{
+			"sections_dept": "span",
+			"minAvg": 61.03,
+			"maxAvg": 93.25,
+			"sumAvg": 48767.89,
+			"avgSection": 74.34
+		},
+		{
+			"sections_dept": "ital",
+			"minAvg": 61,
+			"maxAvg": 91.5,
+			"sumAvg": 24280.36,
+			"avgSection": 74.71
+		},
+		{
+			"sections_dept": "econ",
+			"minAvg": 60.89,
+			"maxAvg": 95,
+			"sumAvg": 171190.52,
+			"avgSection": 76.39
+		},
+		{
+			"sections_dept": "latn",
+			"minAvg": 60.67,
+			"maxAvg": 84.29,
+			"sumAvg": 3519.18,
+			"avgSection": 74.88
+		},
+		{
+			"sections_dept": "stat",
+			"minAvg": 60.6,
+			"maxAvg": 94.7,
+			"sumAvg": 29238.45,
+			"avgSection": 75.75
+		},
+		{
+			"sections_dept": "surg",
+			"minAvg": 60.25,
+			"maxAvg": 94.25,
+			"sumAvg": 3543.95,
+			"avgSection": 82.42
+		},
+		{
+			"sections_dept": "anth",
+			"minAvg": 60.05,
+			"maxAvg": 92.29,
+			"sumAvg": 21637.01,
+			"avgSection": 77.55
+		},
+		{
+			"sections_dept": "test",
+			"minAvg": 60,
+			"maxAvg": 60,
+			"sumAvg": 60,
+			"avgSection": 60
+		},
+		{
+			"sections_dept": "germ",
+			"minAvg": 59.61,
+			"maxAvg": 92.25,
+			"sumAvg": 66305.94,
+			"avgSection": 79.69
+		},
+		{
+			"sections_dept": "ling",
+			"minAvg": 59.06,
+			"maxAvg": 92.25,
+			"sumAvg": 39021.25,
+			"avgSection": 78.83
+		},
+		{
+			"sections_dept": "dhyg",
+			"minAvg": 58.4,
+			"maxAvg": 93.72,
+			"sumAvg": 28119.91,
+			"avgSection": 81.27
+		},
+		{
+			"sections_dept": "musc",
+			"minAvg": 58.33,
+			"maxAvg": 96.5,
+			"sumAvg": 68160.02,
+			"avgSection": 80
+		},
+		{
+			"sections_dept": "enph",
+			"minAvg": 58,
+			"maxAvg": 85.69,
+			"sumAvg": 4423.71,
+			"avgSection": 78.99
+		},
+		{
+			"sections_dept": "apsc",
+			"minAvg": 57.68,
+			"maxAvg": 96,
+			"sumAvg": 50187.54,
+			"avgSection": 76.62
+		},
+		{
+			"sections_dept": "mtrl",
+			"minAvg": 57.4,
+			"maxAvg": 96.25,
+			"sumAvg": 53305.36,
+			"avgSection": 75.93
+		},
+		{
+			"sections_dept": "asia",
+			"minAvg": 57.33,
+			"maxAvg": 86.24,
+			"sumAvg": 46882.22,
+			"avgSection": 74.53
+		},
+		{
+			"sections_dept": "fre",
+			"minAvg": 57.2,
+			"maxAvg": 88.47,
+			"sumAvg": 20166.08,
+			"avgSection": 77.26
+		},
+		{
+			"sections_dept": "eosc",
+			"minAvg": 57,
+			"maxAvg": 93.47,
+			"sumAvg": 128116.51,
+			"avgSection": 77.74
+		},
+		{
+			"sections_dept": "vant",
+			"minAvg": 56.77,
+			"maxAvg": 76.03,
+			"sumAvg": 1366.21,
+			"avgSection": 68.31
+		},
+		{
+			"sections_dept": "biol",
+			"minAvg": 55.96,
+			"maxAvg": 94.33,
+			"sumAvg": 155104.34,
+			"avgSection": 75.99
+		},
+		{
+			"sections_dept": "phys",
+			"minAvg": 55.25,
+			"maxAvg": 95.43,
+			"sumAvg": 85323.53,
+			"avgSection": 78.21
+		},
+		{
+			"sections_dept": "japn",
+			"minAvg": 54.81,
+			"maxAvg": 86.95,
+			"sumAvg": 70695.54,
+			"avgSection": 73.18
+		},
+		{
+			"sections_dept": "medg",
+			"minAvg": 54.43,
+			"maxAvg": 94.7,
+			"sumAvg": 20887.14,
+			"avgSection": 84.22
+		},
+		{
+			"sections_dept": "poli",
+			"minAvg": 54.01,
+			"maxAvg": 86,
+			"sumAvg": 38492.42,
+			"avgSection": 74.31
+		},
+		{
+			"sections_dept": "mech",
+			"minAvg": 53.86,
+			"maxAvg": 93.5,
+			"sumAvg": 101520.38,
+			"avgSection": 79
+		},
+		{
+			"sections_dept": "wrds",
+			"minAvg": 53.64,
+			"maxAvg": 79.12,
+			"sumAvg": 9909.88,
+			"avgSection": 70.28
+		},
+		{
+			"sections_dept": "engl",
+			"minAvg": 53.5,
+			"maxAvg": 89.68,
+			"sumAvg": 156952.79,
+			"avgSection": 73.96
+		},
+		{
+			"sections_dept": "elec",
+			"minAvg": 52.67,
+			"maxAvg": 93.93,
+			"sumAvg": 9928.75,
+			"avgSection": 75.79
+		},
+		{
+			"sections_dept": "apbi",
+			"minAvg": 52.08,
+			"maxAvg": 91.86,
+			"sumAvg": 38266,
+			"avgSection": 77.62
+		},
+		{
+			"sections_dept": "phar",
+			"minAvg": 51.25,
+			"maxAvg": 95.07,
+			"sumAvg": 65894.47,
+			"avgSection": 81.65
+		},
+		{
+			"sections_dept": "lled",
+			"minAvg": 47.29,
+			"maxAvg": 93.2,
+			"sumAvg": 47579.69,
+			"avgSection": 78.38
+		},
+		{
+			"sections_dept": "comm",
+			"minAvg": 46.71,
+			"maxAvg": 94.75,
+			"sumAvg": 272595.35,
+			"avgSection": 76.36
+		},
+		{
+			"sections_dept": "math",
+			"minAvg": 46.52,
+			"maxAvg": 99.78,
+			"sumAvg": 199657.15,
+			"avgSection": 72.03
+		},
+		{
+			"sections_dept": "psyc",
+			"minAvg": 43.33,
+			"maxAvg": 97,
+			"sumAvg": 101621.55,
+			"avgSection": 72.59
+		},
+		{
+			"sections_dept": "chem",
+			"minAvg": 42.5,
+			"maxAvg": 92.57,
+			"sumAvg": 93157.07,
+			"avgSection": 74.29
+		},
+		{
+			"sections_dept": "chbe",
+			"minAvg": 42,
+			"maxAvg": 95.54,
+			"sumAvg": 63319.16,
+			"avgSection": 79.05
+		},
+		{
+			"sections_dept": "educ",
+			"minAvg": 39.03,
+			"maxAvg": 97.5,
+			"sumAvg": 15319.87,
+			"avgSection": 83.72
+		},
+		{
+			"sections_dept": "hist",
+			"minAvg": 34,
+			"maxAvg": 93,
+			"sumAvg": 74799.57,
+			"avgSection": 74.06
+		},
+		{
+			"sections_dept": "phil",
+			"minAvg": 33.2,
+			"maxAvg": 96,
+			"sumAvg": 24314.36,
+			"avgSection": 72.58
+		},
+		{
+			"sections_dept": "civl",
+			"minAvg": 33,
+			"maxAvg": 96.27,
+			"sumAvg": 99142.75,
+			"avgSection": 79.95
+		},
+		{
+			"sections_dept": "fopr",
+			"minAvg": 4.5,
+			"maxAvg": 91,
+			"sumAvg": 7819.84,
+			"avgSection": 75.19
+		},
+		{
+			"sections_dept": "busi",
+			"minAvg": 4,
+			"maxAvg": 88.88,
+			"sumAvg": 119158.99,
+			"avgSection": 70.63
+		},
+		{
+			"sections_dept": "wood",
+			"minAvg": 1,
+			"maxAvg": 89,
+			"sumAvg": 26070.95,
+			"avgSection": 75.35
+		},
+		{
+			"sections_dept": "frst",
+			"minAvg": 0,
+			"maxAvg": 96.36,
+			"sumAvg": 71091.2,
+			"avgSection": 78.12
+		},
+		{
+			"sections_dept": "lfs",
+			"minAvg": 0,
+			"maxAvg": 90.83,
+			"sumAvg": 11369.65,
+			"avgSection": 78.41
+		}
+	]
+}

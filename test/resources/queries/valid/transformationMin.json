@@ -1,0 +1,203 @@
+{
+	"title": "transformation min",
+	"input": {
+		"WHERE": {},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"rooms_shortname"
+			],
+			"APPLY": [
+				{
+					"numRooms": {
+						"MIN": "rooms_seats"
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_shortname",
+				"numRooms"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_shortname": "ALRD",
+			"numRooms": 20
+		},
+		{
+			"rooms_shortname": "ANSO",
+			"numRooms": 26
+		},
+		{
+			"rooms_shortname": "AERL",
+			"numRooms": 144
+		},
+		{
+			"rooms_shortname": "AUDX",
+			"numRooms": 20
+		},
+		{
+			"rooms_shortname": "BIOL",
+			"numRooms": 16
+		},
+		{
+			"rooms_shortname": "BRKX",
+			"numRooms": 24
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"numRooms": 18
+		},
+		{
+			"rooms_shortname": "CIRS",
+			"numRooms": 426
+		},
+		{
+			"rooms_shortname": "CHBE",
+			"numRooms": 60
+		},
+		{
+			"rooms_shortname": "CHEM",
+			"numRooms": 90
+		},
+		{
+			"rooms_shortname": "CEME",
+			"numRooms": 22
+		},
+		{
+			"rooms_shortname": "EOSM",
+			"numRooms": 50
+		},
+		{
+			"rooms_shortname": "ESB",
+			"numRooms": 80
+		},
+		{
+			"rooms_shortname": "FNH",
+			"numRooms": 12
+		},
+		{
+			"rooms_shortname": "FSC",
+			"numRooms": 18
+		},
+		{
+			"rooms_shortname": "FORW",
+			"numRooms": 35
+		},
+		{
+			"rooms_shortname": "LASR",
+			"numRooms": 20
+		},
+		{
+			"rooms_shortname": "FRDM",
+			"numRooms": 160
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"numRooms": 21
+		},
+		{
+			"rooms_shortname": "HEBB",
+			"numRooms": 54
+		},
+		{
+			"rooms_shortname": "HENN",
+			"numRooms": 30
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"numRooms": 16
+		},
+		{
+			"rooms_shortname": "DMP",
+			"numRooms": 40
+		},
+		{
+			"rooms_shortname": "IONA",
+			"numRooms": 50
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"numRooms": 8
+		},
+		{
+			"rooms_shortname": "SOWK",
+			"numRooms": 12
+		},
+		{
+			"rooms_shortname": "LSK",
+			"numRooms": 42
+		},
+		{
+			"rooms_shortname": "LSC",
+			"numRooms": 125
+		},
+		{
+			"rooms_shortname": "MCLD",
+			"numRooms": 40
+		},
+		{
+			"rooms_shortname": "MCML",
+			"numRooms": 6
+		},
+		{
+			"rooms_shortname": "MATH",
+			"numRooms": 25
+		},
+		{
+			"rooms_shortname": "MATX",
+			"numRooms": 106
+		},
+		{
+			"rooms_shortname": "SCRF",
+			"numRooms": 20
+		},
+		{
+			"rooms_shortname": "ORCH",
+			"numRooms": 16
+		},
+		{
+			"rooms_shortname": "PHRM",
+			"numRooms": 7
+		},
+		{
+			"rooms_shortname": "PCOH",
+			"numRooms": 24
+		},
+		{
+			"rooms_shortname": "OSBO",
+			"numRooms": 39
+		},
+		{
+			"rooms_shortname": "SPPH",
+			"numRooms": 12
+		},
+		{
+			"rooms_shortname": "SRC",
+			"numRooms": 299
+		},
+		{
+			"rooms_shortname": "UCLL",
+			"numRooms": 30
+		},
+		{
+			"rooms_shortname": "MGYM",
+			"numRooms": 25
+		},
+		{
+			"rooms_shortname": "WESB",
+			"numRooms": 102
+		},
+		{
+			"rooms_shortname": "SWNG",
+			"numRooms": 27
+		},
+		{
+			"rooms_shortname": "WOOD",
+			"numRooms": 10
+		}
+	]
+}

@@ -1,0 +1,32 @@
+{
+	"title": "invalid transformation obj",
+	"input": {
+		"WHERE": {},
+		"TRANSFORMATIONS": [
+			[
+				"rooms_shortname"
+			],
+			[
+				{
+					"avgSeats": {
+						"AVG": "rooms_seats"
+					}
+				}
+			]
+		],
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_shortname",
+				"avgSeats"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"avgSeats"
+				]
+			}
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

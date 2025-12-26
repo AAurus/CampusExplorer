@@ -1,0 +1,20 @@
+{
+	"title": "invalid room sort no keys",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_fullname",
+				"rooms_shortname",
+				"rooms_number",
+				"rooms_seats"
+			],
+			"ORDER": {
+				"dir": "UP",
+				"keys": []
+			}
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

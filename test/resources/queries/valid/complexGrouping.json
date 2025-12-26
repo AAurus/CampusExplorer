@@ -1,0 +1,705 @@
+{
+	"title": "complex grouping",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"rooms_furniture": "*Tables*"
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"rooms_shortname",
+				"rooms_type",
+				"rooms_furniture"
+			],
+			"APPLY": [
+				{
+					"roomCount": {
+						"COUNT": "rooms_number"
+					}
+				},
+				{
+					"totalCapacity": {
+						"SUM": "rooms_seats"
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_shortname",
+				"rooms_type",
+				"rooms_furniture",
+				"roomCount",
+				"totalCapacity"
+			],
+			"ORDER": {
+				"dir": "UP",
+				"keys": [
+					"roomCount"
+				]
+			}
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_shortname": "ALRD",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 44
+		},
+		{
+			"rooms_shortname": "ANSO",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 26
+		},
+		{
+			"rooms_shortname": "BIOL",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 76
+		},
+		{
+			"rooms_shortname": "BRKX",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 70
+		},
+		{
+			"rooms_shortname": "BRKX",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 24
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Moveable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 24
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Moveable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 78
+		},
+		{
+			"rooms_shortname": "CHBE",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 60
+		},
+		{
+			"rooms_shortname": "CEME",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Fixed Chairs",
+			"roomCount": 1,
+			"totalCapacity": 100
+		},
+		{
+			"rooms_shortname": "EOSM",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 50
+		},
+		{
+			"rooms_shortname": "ESB",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 80
+		},
+		{
+			"rooms_shortname": "FNH",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 28
+		},
+		{
+			"rooms_shortname": "FORW",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 63
+		},
+		{
+			"rooms_shortname": "LASR",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Fixed Chairs",
+			"roomCount": 1,
+			"totalCapacity": 80
+		},
+		{
+			"rooms_shortname": "FRDM",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 160
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 72
+		},
+		{
+			"rooms_shortname": "HEBB",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Fixed Chairs",
+			"roomCount": 1,
+			"totalCapacity": 375
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_type": "TBD",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 32
+		},
+		{
+			"rooms_shortname": "IONA",
+			"rooms_type": "Case Style",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 100
+		},
+		{
+			"rooms_shortname": "IONA",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 50
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_type": "Case Style",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 50
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Fixed Chairs",
+			"roomCount": 1,
+			"totalCapacity": 154
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 112
+		},
+		{
+			"rooms_shortname": "MCLD",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 40
+		},
+		{
+			"rooms_shortname": "MCML",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 47
+		},
+		{
+			"rooms_shortname": "MCML",
+			"rooms_type": "Case Style",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 72
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 60
+		},
+		{
+			"rooms_shortname": "ORCH",
+			"rooms_type": "Active Learning",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 16
+		},
+		{
+			"rooms_shortname": "PHRM",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 72
+		},
+		{
+			"rooms_shortname": "PCOH",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 40
+		},
+		{
+			"rooms_shortname": "OSBO",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 40
+		},
+		{
+			"rooms_shortname": "OSBO",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 442
+		},
+		{
+			"rooms_shortname": "SPPH",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 66
+		},
+		{
+			"rooms_shortname": "UCLL",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 30
+		},
+		{
+			"rooms_shortname": "UCLL",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 1,
+			"totalCapacity": 55
+		},
+		{
+			"rooms_shortname": "UCLL",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 1,
+			"totalCapacity": 48
+		},
+		{
+			"rooms_shortname": "ALRD",
+			"rooms_type": "Case Style",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 2,
+			"totalCapacity": 144
+		},
+		{
+			"rooms_shortname": "ALRD",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 40
+		},
+		{
+			"rooms_shortname": "ANSO",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Moveable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 70
+		},
+		{
+			"rooms_shortname": "AUDX",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 41
+		},
+		{
+			"rooms_shortname": "BIOL",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 32
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Case Style",
+			"rooms_furniture": "Classroom-Fixed Tables/Fixed Chairs",
+			"roomCount": 2,
+			"totalCapacity": 216
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Case Style",
+			"rooms_furniture": "Classroom-Fixed Tables/Moveable Chairs",
+			"roomCount": 2,
+			"totalCapacity": 134
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Case Style",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 2,
+			"totalCapacity": 143
+		},
+		{
+			"rooms_shortname": "CHBE",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 2,
+			"totalCapacity": 294
+		},
+		{
+			"rooms_shortname": "CEME",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 48
+		},
+		{
+			"rooms_shortname": "FSC",
+			"rooms_type": "Case Style",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 2,
+			"totalCapacity": 130
+		},
+		{
+			"rooms_shortname": "FORW",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 79
+		},
+		{
+			"rooms_shortname": "LASR",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 40
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Moveable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 60
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 2,
+			"totalCapacity": 108
+		},
+		{
+			"rooms_shortname": "DMP",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 80
+		},
+		{
+			"rooms_shortname": "LSK",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Fixed Chairs",
+			"roomCount": 2,
+			"totalCapacity": 388
+		},
+		{
+			"rooms_shortname": "LSK",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 117
+		},
+		{
+			"rooms_shortname": "MCLD",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Fixed Chairs",
+			"roomCount": 2,
+			"totalCapacity": 259
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 96
+		},
+		{
+			"rooms_shortname": "SCRF",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Moveable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 80
+		},
+		{
+			"rooms_shortname": "PHRM",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 2,
+			"totalCapacity": 403
+		},
+		{
+			"rooms_shortname": "PCOH",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 80
+		},
+		{
+			"rooms_shortname": "SPPH",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 2,
+			"totalCapacity": 58
+		},
+		{
+			"rooms_shortname": "SWNG",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Moveable Tables & Chairs",
+			"roomCount": 2,
+			"totalCapacity": 54
+		},
+		{
+			"rooms_shortname": "CEME",
+			"rooms_type": "Case Style",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 3,
+			"totalCapacity": 141
+		},
+		{
+			"rooms_shortname": "HEBB",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 3,
+			"totalCapacity": 162
+		},
+		{
+			"rooms_shortname": "HENN",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 3,
+			"totalCapacity": 96
+		},
+		{
+			"rooms_shortname": "DMP",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 3,
+			"totalCapacity": 360
+		},
+		{
+			"rooms_shortname": "SOWK",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 3,
+			"totalCapacity": 44
+		},
+		{
+			"rooms_shortname": "LSC",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 3,
+			"totalCapacity": 825
+		},
+		{
+			"rooms_shortname": "MCLD",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 3,
+			"totalCapacity": 204
+		},
+		{
+			"rooms_shortname": "SPPH",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 3,
+			"totalCapacity": 42
+		},
+		{
+			"rooms_shortname": "SRC",
+			"rooms_type": "TBD",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 3,
+			"totalCapacity": 897
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 4,
+			"totalCapacity": 273
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Moveable Tables & Chairs",
+			"roomCount": 4,
+			"totalCapacity": 94
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 4,
+			"totalCapacity": 262
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 4,
+			"totalCapacity": 87
+		},
+		{
+			"rooms_shortname": "MCML",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 4,
+			"totalCapacity": 96
+		},
+		{
+			"rooms_shortname": "ORCH",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 4,
+			"totalCapacity": 147
+		},
+		{
+			"rooms_shortname": "ORCH",
+			"rooms_type": "Active Learning",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 4,
+			"totalCapacity": 100
+		},
+		{
+			"rooms_shortname": "PCOH",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 4,
+			"totalCapacity": 96
+		},
+		{
+			"rooms_shortname": "SWNG",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 4,
+			"totalCapacity": 755
+		},
+		{
+			"rooms_shortname": "WOOD",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 4,
+			"totalCapacity": 448
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 5,
+			"totalCapacity": 188
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 5,
+			"totalCapacity": 218
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Moveable Tables & Chairs",
+			"roomCount": 5,
+			"totalCapacity": 40
+		},
+		{
+			"rooms_shortname": "FSC",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 6,
+			"totalCapacity": 142
+		},
+		{
+			"rooms_shortname": "SWNG",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 7,
+			"totalCapacity": 189
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_type": "Case Style",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 8,
+			"totalCapacity": 395
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_type": "Tiered Large Group",
+			"rooms_furniture": "Classroom-Fixed Tables/Movable Chairs",
+			"roomCount": 8,
+			"totalCapacity": 706
+		},
+		{
+			"rooms_shortname": "PHRM",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 8,
+			"totalCapacity": 63
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 9,
+			"totalCapacity": 182
+		},
+		{
+			"rooms_shortname": "SWNG",
+			"rooms_type": "Open Design General Purpose",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 9,
+			"totalCapacity": 423
+		},
+		{
+			"rooms_shortname": "WOOD",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 9,
+			"totalCapacity": 144
+		},
+		{
+			"rooms_shortname": "MCML",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Moveable Tables & Chairs",
+			"roomCount": 11,
+			"totalCapacity": 84
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 13,
+			"totalCapacity": 323
+		},
+		{
+			"rooms_shortname": "SCRF",
+			"rooms_type": "Small Group",
+			"rooms_furniture": "Classroom-Movable Tables & Chairs",
+			"roomCount": 19,
+			"totalCapacity": 644
+		}
+	]
+}

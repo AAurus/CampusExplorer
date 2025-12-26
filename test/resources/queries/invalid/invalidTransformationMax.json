@@ -1,0 +1,26 @@
+{
+	"title": "invalid transformation max",
+	"input": {
+		"WHERE": {},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"rooms_shortname"
+			],
+			"APPLY": [
+				{
+					"numRooms": {
+						"MAX": "rooms_number"
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_shortname",
+				"numRooms"
+			]
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

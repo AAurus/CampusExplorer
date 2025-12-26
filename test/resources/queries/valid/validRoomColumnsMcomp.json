@@ -1,0 +1,64 @@
+{
+	"title": "valid room columns mcomp",
+	"input": {
+		"WHERE": {
+			"EQ": {
+				"rooms_seats": 50
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_fullname",
+				"rooms_shortname",
+				"rooms_number",
+				"rooms_seats"
+			],
+			"ORDER": "rooms_shortname"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_fullname": "Allard Hall (LAW)",
+			"rooms_shortname": "ALRD",
+			"rooms_number": "121",
+			"rooms_seats": 50
+		},
+		{
+			"rooms_fullname": "Buchanan",
+			"rooms_shortname": "BUCH",
+			"rooms_number": "D316",
+			"rooms_seats": 50
+		},
+		{
+			"rooms_fullname": "Buchanan",
+			"rooms_shortname": "BUCH",
+			"rooms_number": "D317",
+			"rooms_seats": 50
+		},
+		{
+			"rooms_fullname": "Buchanan",
+			"rooms_shortname": "BUCH",
+			"rooms_number": "D322",
+			"rooms_seats": 50
+		},
+		{
+			"rooms_fullname": "Earth and Ocean Sciences - Main",
+			"rooms_shortname": "EOSM",
+			"rooms_number": "135",
+			"rooms_seats": 50
+		},
+		{
+			"rooms_fullname": "Irving K Barber Learning Centre",
+			"rooms_shortname": "IBLC",
+			"rooms_number": "155",
+			"rooms_seats": 50
+		},
+		{
+			"rooms_fullname": "Iona Building",
+			"rooms_shortname": "IONA",
+			"rooms_number": "633",
+			"rooms_seats": 50
+		}
+	]
+}

@@ -1,0 +1,624 @@
+{
+	"title": "complex transform order 3",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": [
+				"rooms_shortname",
+				"rooms_type",
+				"totalSeats",
+				"avgSeats"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"totalSeats",
+					"rooms_shortname"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"rooms_shortname",
+				"rooms_type"
+			],
+			"APPLY": [
+				{
+					"totalSeats": {
+						"SUM": "rooms_seats"
+					}
+				},
+				{
+					"avgSeats": {
+						"AVG": "rooms_seats"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 1238,
+			"avgSeats": 123.8
+		},
+		{
+			"rooms_shortname": "WOOD",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 1132,
+			"avgSeats": 188.67
+		},
+		{
+			"rooms_shortname": "CHEM",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 913,
+			"avgSeats": 152.17
+		},
+		{
+			"rooms_shortname": "SRC",
+			"rooms_type": "TBD",
+			"totalSeats": 897,
+			"avgSeats": 299
+		},
+		{
+			"rooms_shortname": "LSC",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 825,
+			"avgSeats": 275
+		},
+		{
+			"rooms_shortname": "SWNG",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 755,
+			"avgSeats": 188.75
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 730,
+			"avgSeats": 40.56
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Small Group",
+			"totalSeats": 729,
+			"avgSeats": 27
+		},
+		{
+			"rooms_shortname": "SCRF",
+			"rooms_type": "Small Group",
+			"totalSeats": 724,
+			"avgSeats": 34.48
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 706,
+			"avgSeats": 88.25
+		},
+		{
+			"rooms_shortname": "ESB",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 580,
+			"avgSeats": 193.33
+		},
+		{
+			"rooms_shortname": "HENN",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 562,
+			"avgSeats": 187.33
+		},
+		{
+			"rooms_shortname": "BUCH",
+			"rooms_type": "Case Style",
+			"totalSeats": 493,
+			"avgSeats": 82.17
+		},
+		{
+			"rooms_shortname": "OSBO",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 442,
+			"avgSeats": 442
+		},
+		{
+			"rooms_shortname": "WESB",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 427,
+			"avgSeats": 213.5
+		},
+		{
+			"rooms_shortname": "CIRS",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 426,
+			"avgSeats": 426
+		},
+		{
+			"rooms_shortname": "SWNG",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 423,
+			"avgSeats": 47
+		},
+		{
+			"rooms_shortname": "PHRM",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 403,
+			"avgSeats": 201.5
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_type": "Case Style",
+			"totalSeats": 395,
+			"avgSeats": 49.38
+		},
+		{
+			"rooms_shortname": "LSK",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 388,
+			"avgSeats": 194
+		},
+		{
+			"rooms_shortname": "HEBB",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 375,
+			"avgSeats": 375
+		},
+		{
+			"rooms_shortname": "DMP",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 360,
+			"avgSeats": 120
+		},
+		{
+			"rooms_shortname": "FSC",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 349,
+			"avgSeats": 174.5
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 334,
+			"avgSeats": 66.8
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 326,
+			"avgSeats": 46.57
+		},
+		{
+			"rooms_shortname": "BIOL",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 304,
+			"avgSeats": 152
+		},
+		{
+			"rooms_shortname": "CHBE",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 294,
+			"avgSeats": 147
+		},
+		{
+			"rooms_shortname": "SCRF",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 280,
+			"avgSeats": 280
+		},
+		{
+			"rooms_shortname": "MCML",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 274,
+			"avgSeats": 137
+		},
+		{
+			"rooms_shortname": "ORCH",
+			"rooms_type": "Active Learning",
+			"totalSeats": 272,
+			"avgSeats": 30.22
+		},
+		{
+			"rooms_shortname": "ORCH",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 270,
+			"avgSeats": 27
+		},
+		{
+			"rooms_shortname": "MCLD",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 259,
+			"avgSeats": 129.5
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_type": "Small Group",
+			"totalSeats": 252,
+			"avgSeats": 16.8
+		},
+		{
+			"rooms_shortname": "SWNG",
+			"rooms_type": "Small Group",
+			"totalSeats": 243,
+			"avgSeats": 27
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 225,
+			"avgSeats": 225
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 224,
+			"avgSeats": 224
+		},
+		{
+			"rooms_shortname": "MCLD",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 204,
+			"avgSeats": 68
+		},
+		{
+			"rooms_shortname": "MCML",
+			"rooms_type": "Small Group",
+			"totalSeats": 180,
+			"avgSeats": 12
+		},
+		{
+			"rooms_shortname": "LASR",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 174,
+			"avgSeats": 87
+		},
+		{
+			"rooms_shortname": "WOOD",
+			"rooms_type": "Small Group",
+			"totalSeats": 165,
+			"avgSeats": 16.5
+		},
+		{
+			"rooms_shortname": "HEBB",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 162,
+			"avgSeats": 54
+		},
+		{
+			"rooms_shortname": "FRDM",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 160,
+			"avgSeats": 160
+		},
+		{
+			"rooms_shortname": "SOWK",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 157,
+			"avgSeats": 39.25
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 156,
+			"avgSeats": 39
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 154,
+			"avgSeats": 154
+		},
+		{
+			"rooms_shortname": "ALRD",
+			"rooms_type": "Case Style",
+			"totalSeats": 144,
+			"avgSeats": 72
+		},
+		{
+			"rooms_shortname": "AERL",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 144,
+			"avgSeats": 144
+		},
+		{
+			"rooms_shortname": "FSC",
+			"rooms_type": "Small Group",
+			"totalSeats": 142,
+			"avgSeats": 23.67
+		},
+		{
+			"rooms_shortname": "CEME",
+			"rooms_type": "Case Style",
+			"totalSeats": 141,
+			"avgSeats": 47
+		},
+		{
+			"rooms_shortname": "FSC",
+			"rooms_type": "Case Style",
+			"totalSeats": 130,
+			"avgSeats": 65
+		},
+		{
+			"rooms_shortname": "PCOH",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 120,
+			"avgSeats": 40
+		},
+		{
+			"rooms_shortname": "PCOH",
+			"rooms_type": "Small Group",
+			"totalSeats": 120,
+			"avgSeats": 24
+		},
+		{
+			"rooms_shortname": "ORCH",
+			"rooms_type": "Studio Lab",
+			"totalSeats": 120,
+			"avgSeats": 60
+		},
+		{
+			"rooms_shortname": "LSK",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 117,
+			"avgSeats": 58.5
+		},
+		{
+			"rooms_shortname": "MATH",
+			"rooms_type": "Small Group",
+			"totalSeats": 115,
+			"avgSeats": 38.33
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 112,
+			"avgSeats": 112
+		},
+		{
+			"rooms_shortname": "MATX",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 106,
+			"avgSeats": 106
+		},
+		{
+			"rooms_shortname": "UCLL",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 103,
+			"avgSeats": 51.5
+		},
+		{
+			"rooms_shortname": "SPPH",
+			"rooms_type": "Small Group",
+			"totalSeats": 100,
+			"avgSeats": 20
+		},
+		{
+			"rooms_shortname": "IONA",
+			"rooms_type": "Case Style",
+			"totalSeats": 100,
+			"avgSeats": 100
+		},
+		{
+			"rooms_shortname": "CEME",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 100,
+			"avgSeats": 100
+		},
+		{
+			"rooms_shortname": "FNH",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 99,
+			"avgSeats": 99
+		},
+		{
+			"rooms_shortname": "FNH",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 97,
+			"avgSeats": 48.5
+		},
+		{
+			"rooms_shortname": "HENN",
+			"rooms_type": "Small Group",
+			"totalSeats": 96,
+			"avgSeats": 32
+		},
+		{
+			"rooms_shortname": "ANSO",
+			"rooms_type": "Small Group",
+			"totalSeats": 96,
+			"avgSeats": 32
+		},
+		{
+			"rooms_shortname": "ANSO",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 90,
+			"avgSeats": 90
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_type": "Small Group",
+			"totalSeats": 87,
+			"avgSeats": 21.75
+		},
+		{
+			"rooms_shortname": "ALRD",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 84,
+			"avgSeats": 28
+		},
+		{
+			"rooms_shortname": "DMP",
+			"rooms_type": "Small Group",
+			"totalSeats": 80,
+			"avgSeats": 40
+		},
+		{
+			"rooms_shortname": "OSBO",
+			"rooms_type": "Small Group",
+			"totalSeats": 79,
+			"avgSeats": 39.5
+		},
+		{
+			"rooms_shortname": "FORW",
+			"rooms_type": "Small Group",
+			"totalSeats": 79,
+			"avgSeats": 39.5
+		},
+		{
+			"rooms_shortname": "PHRM",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 72,
+			"avgSeats": 72
+		},
+		{
+			"rooms_shortname": "MCML",
+			"rooms_type": "Case Style",
+			"totalSeats": 72,
+			"avgSeats": 72
+		},
+		{
+			"rooms_shortname": "BRKX",
+			"rooms_type": "Tiered Large Group",
+			"totalSeats": 70,
+			"avgSeats": 70
+		},
+		{
+			"rooms_shortname": "FNH",
+			"rooms_type": "Small Group",
+			"totalSeats": 67,
+			"avgSeats": 22.33
+		},
+		{
+			"rooms_shortname": "SPPH",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 66,
+			"avgSeats": 66
+		},
+		{
+			"rooms_shortname": "MGYM",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 65,
+			"avgSeats": 32.5
+		},
+		{
+			"rooms_shortname": "PHRM",
+			"rooms_type": "Small Group",
+			"totalSeats": 63,
+			"avgSeats": 7.88
+		},
+		{
+			"rooms_shortname": "FORW",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 63,
+			"avgSeats": 63
+		},
+		{
+			"rooms_shortname": "LASR",
+			"rooms_type": "",
+			"totalSeats": 60,
+			"avgSeats": 60
+		},
+		{
+			"rooms_shortname": "GEOG",
+			"rooms_type": "Small Group",
+			"totalSeats": 60,
+			"avgSeats": 30
+		},
+		{
+			"rooms_shortname": "CHBE",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 60,
+			"avgSeats": 60
+		},
+		{
+			"rooms_shortname": "LASR",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 51,
+			"avgSeats": 51
+		},
+		{
+			"rooms_shortname": "IONA",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 50,
+			"avgSeats": 50
+		},
+		{
+			"rooms_shortname": "IBLC",
+			"rooms_type": "Case Style",
+			"totalSeats": 50,
+			"avgSeats": 50
+		},
+		{
+			"rooms_shortname": "EOSM",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 50,
+			"avgSeats": 50
+		},
+		{
+			"rooms_shortname": "CEME",
+			"rooms_type": "Small Group",
+			"totalSeats": 48,
+			"avgSeats": 24
+		},
+		{
+			"rooms_shortname": "MCML",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 47,
+			"avgSeats": 47
+		},
+		{
+			"rooms_shortname": "SOWK",
+			"rooms_type": "Small Group",
+			"totalSeats": 44,
+			"avgSeats": 14.67
+		},
+		{
+			"rooms_shortname": "AUDX",
+			"rooms_type": "Small Group",
+			"totalSeats": 41,
+			"avgSeats": 20.5
+		},
+		{
+			"rooms_shortname": "MCLD",
+			"rooms_type": "Small Group",
+			"totalSeats": 40,
+			"avgSeats": 40
+		},
+		{
+			"rooms_shortname": "LASR",
+			"rooms_type": "Small Group",
+			"totalSeats": 40,
+			"avgSeats": 20
+		},
+		{
+			"rooms_shortname": "BIOL",
+			"rooms_type": "Small Group",
+			"totalSeats": 32,
+			"avgSeats": 16
+		},
+		{
+			"rooms_shortname": "ANGU",
+			"rooms_type": "TBD",
+			"totalSeats": 32,
+			"avgSeats": 32
+		},
+		{
+			"rooms_shortname": "UCLL",
+			"rooms_type": "Small Group",
+			"totalSeats": 30,
+			"avgSeats": 30
+		},
+		{
+			"rooms_shortname": "UCLL",
+			"rooms_type": "Studio Lab",
+			"totalSeats": 30,
+			"avgSeats": 30
+		},
+		{
+			"rooms_shortname": "BRKX",
+			"rooms_type": "Open Design General Purpose",
+			"totalSeats": 24,
+			"avgSeats": 24
+		}
+	]
+}

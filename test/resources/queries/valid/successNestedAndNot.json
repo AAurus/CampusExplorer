@@ -1,0 +1,52 @@
+{
+	"title": "success nested and not",
+	"input": {
+		"WHERE": {
+			"AND": [
+				{
+					"NOT": {
+						"IS": {
+							"sections_dept": "math"
+						}
+					}
+				},
+				{
+					"EQ": {
+						"sections_avg": 70
+					}
+				},
+				{
+					"EQ": {
+						"sections_year": 2016
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"sections_id",
+				"sections_avg"
+			],
+			"ORDER": "sections_avg"
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "phil",
+			"sections_id": "485",
+			"sections_avg": 70
+		},
+		{
+			"sections_dept": "fren",
+			"sections_id": "342",
+			"sections_avg": 70
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "325",
+			"sections_avg": 70
+		}
+	]
+}

@@ -1,0 +1,147 @@
+{
+	"title": "sections complex tranformation avg count",
+	"input": {
+		"WHERE": {
+			"OR": [
+				{
+					"AND": [
+						{
+							"GT": {
+								"sections_avg": 90
+							}
+						},
+						{
+							"IS": {
+								"sections_dept": "adhe"
+							}
+						}
+					]
+				},
+				{
+					"EQ": {
+						"sections_avg": 95
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"avgSection",
+				"totalSections"
+			],
+			"ORDER": {
+				"dir": "UP",
+				"keys": [
+					"avgSection",
+					"totalSections"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"totalSections": {
+						"COUNT": "sections_id"
+					}
+				},
+				{
+					"avgSection": {
+						"AVG": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "adhe",
+			"avgSection": 91.39,
+			"totalSections": 3
+		},
+		{
+			"sections_dept": "bmeg",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "cnps",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "cpsc",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "crwr",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "econ",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "edcp",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "math",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "musc",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "nurs",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "obst",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "psyc",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "rhsc",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "sowk",
+			"avgSection": 95,
+			"totalSections": 1
+		},
+		{
+			"sections_dept": "epse",
+			"avgSection": 95,
+			"totalSections": 2
+		},
+		{
+			"sections_dept": "kin",
+			"avgSection": 95,
+			"totalSections": 2
+		},
+		{
+			"sections_dept": "mtrl",
+			"avgSection": 95,
+			"totalSections": 2
+		}
+	]
+}

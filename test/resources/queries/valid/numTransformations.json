@@ -1,0 +1,195 @@
+{
+	"title": "num transformations",
+	"input": {
+		"WHERE": {
+			"OR": [
+				{
+					"AND": [
+						{
+							"GT": {
+								"sections_avg": 90
+							}
+						},
+						{
+							"IS": {
+								"sections_dept": "adhe"
+							}
+						}
+					]
+				},
+				{
+					"EQ": {
+						"sections_avg": 95
+					}
+				}
+			]
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"minAvg",
+				"maxAvg",
+				"sumAvg",
+				"avgSection"
+			],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": [
+					"minAvg",
+					"maxAvg",
+					"sumAvg",
+					"avgSection"
+				]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [
+				"sections_dept"
+			],
+			"APPLY": [
+				{
+					"minAvg": {
+						"MIN": "sections_avg"
+					}
+				},
+				{
+					"maxAvg": {
+						"MAX": "sections_avg"
+					}
+				},
+				{
+					"sumAvg": {
+						"SUM": "sections_avg"
+					}
+				},
+				{
+					"avgSection": {
+						"AVG": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "crwr",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 665,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "musc",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 570,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "epse",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 285,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "kin",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 285,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "mtrl",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 285,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "bmeg",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 190,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "cnps",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 190,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "cpsc",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 190,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "econ",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 190,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "edcp",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 190,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "math",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 190,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "nurs",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 190,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "psyc",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 190,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "obst",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 95,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "rhsc",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 95,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "sowk",
+			"minAvg": 95,
+			"maxAvg": 95,
+			"sumAvg": 95,
+			"avgSection": 95
+		},
+		{
+			"sections_dept": "adhe",
+			"minAvg": 90.02,
+			"maxAvg": 96.11,
+			"sumAvg": 1370.83,
+			"avgSection": 91.39
+		}
+	]
+}
